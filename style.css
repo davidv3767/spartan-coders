@@ -4,11 +4,10 @@ body {
     background-size: cover;
     background-attachment: fixed;
     background-position: center;
-    font-family: serif;
     margin: 0;
     padding: 0;
     color: #FFFFFF;
-    font: "Inter", sans-serif;
+    font-family: "Inter", sans-serif;
 }
 
 h1, h2, h3, h4, h5, h6, p, ul, li {
@@ -17,7 +16,7 @@ h1, h2, h3, h4, h5, h6, p, ul, li {
 }
 
 h1, h2, h3, .menu {
-    font: "Space Grotesk", sans-serif;
+    font-family: "Space Grotesk", sans-serif;
 }
 
 .content-box {
@@ -77,7 +76,6 @@ a.white-link:active {
     margin: 15px;
     padding-bottom: 15px;
     overflow: hidden;
-    font-family: sans-serif;
 }
 
 .project img {
