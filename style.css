@@ -1,5 +1,5 @@
 body {
-    background-image: url("mainpage.jpeg");
+    background-color: #800000;
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
@@ -8,11 +8,16 @@ body {
     margin: 0;
     padding: 0;
     color: #FFFFFF;
+    font: "Inter", sans-serif;
 }
 
-h1, h2, h3, p, ul {
+h1, h2, h3, h4, h5, h6, p, ul, li {
     padding-left: 20px;
     padding-right: 20px;
+}
+
+h1, h2, h3, .menu {
+    font: "Space Grotesk", sans-serif;
 }
 
 .content-box {
@@ -52,7 +57,7 @@ h1, h2, h3, p, ul {
 
 .menu li a:hover {
     background-color: #555;
-    color: #009D94;
+    color: #800000;
 }
 
 a.white-link, 
@@ -60,4 +65,48 @@ a.white-link:visited,
 a.white-link:hover, 
 a.white-link:active {
     color: #ffffff;
+}
+
+.project {
+    display: inline-block;
+    vertical-align: top;
+    width: 260px;
+    background: #222224;
+    border: 1px solid #000;
+    border-radius: 12px;
+    margin: 15px;
+    padding-bottom: 15px;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+.project img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    background: #6c6e75;
+}
+
+.project h3, .project p {
+    padding: 0 15px;
+}
+
+.project p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.btn {
+    display: block;
+    margin: 15px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #555;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #800000;
 }
